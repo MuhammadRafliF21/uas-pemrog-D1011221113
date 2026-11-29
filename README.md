@@ -1,6 +1,6 @@
 # Analisis Kinerja Ruas Jalan Perkotaan (Tipe 2/2 TT)
 
-- **Nama:** [Isi Nama Lengkap / Username GitHub Anda]
+- **Nama:** Muhammad Rafli Fadillah
 - **NIM:** D1011221113
 - **Prodi:** Teknik Sipil, Universitas Tanjungpura
 - **Repo:** [uas-pemrog-d1011221113](https://github.com/[username-github-anda]/uas-pemrog-d1011221113)
