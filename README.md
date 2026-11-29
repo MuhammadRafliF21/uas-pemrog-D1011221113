@@ -1,4 +1,4 @@
-# Analisis Kinerja Ruas Jalan Perkotaan (Tipe 2/2 TT)
+# Analisis Kinerja Ruas Jalan Perkotaan 
 
 - **Nama:** Muhammad Rafli Fadillah
 - **NIM:** D1011221113
