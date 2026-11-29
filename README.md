@@ -7,7 +7,7 @@
 
 ## Ringkasan Proyek
 
-Proyek ini merupakan implementasi pengolahan dan analisis kinerja lalu lintas ruas jalan perkotaan tipe **2 lajur 2 arah tak terbagi (2/2 TT)** menggunakan Python dan Jupyter Notebook. Analisis mengacu pada pedoman kapasitas jalan Indonesia (PKJI/MKJI) selama 12 jam pengamatan (06:00–18:00).
+Proyek ini merupakan implementasi pengolahan dan analisis kinerja lalu lintas ruas jalan perkotaan selama 12 jam pengamatan (06:00–18:00) menggunakan pendekatan kapasitas dan kecepatan arus bebas (PKJI 2023).
 
 Data yang digunakan merupakan volume lalu lintas per jam untuk tiga klasifikasi kendaraan (MC, LV, dan HV) yang dikalibrasi menggunakan parameter digit akhir NIM (`N1 = 3`, `N2 = 1`, `N12 = 13`, serta lebar jalur efektif `Wc = 6,30 m`). Notebook menghitung parameter kinerja lalu lintas utama, antara lain:
 
