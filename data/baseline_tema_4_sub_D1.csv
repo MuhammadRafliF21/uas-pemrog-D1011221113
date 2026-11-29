@@ -1,0 +1,20 @@
+# BASELINE DATASET TEMA D - SUB-VARIAN D1: KINERJA RUAS JALAN & LOS (PKJI 2023)
+# Formula NIM:
+# MC = MC_base * (1.0 + N1/100)
+# LV = LV_base * (1.0 + N2/100)
+# HV = HV_base * (1.0 + N12/500)
+# Lebar Jalur: Wc = 6.0 + (N1 * 0.1) m
+# Kapasitas Dasar: C0 = 2900 smp/jam (tipe 2/2 TT) atau 3300 smp/jam (tipe 4/2 D)
+Jam_Pengamatan,MC_base_kend_jam,LV_base_kend_jam,HV_base_kend_jam
+06:00 - 07:00,2100,450,60
+07:00 - 08:00,3400,780,95
+08:00 - 09:00,2800,620,80
+09:00 - 10:00,2200,510,70
+10:00 - 11:00,2300,540,75
+11:00 - 12:00,3100,710,85
+12:00 - 13:00,2400,530,65
+13:00 - 14:00,2200,490,60
+14:00 - 15:00,2500,580,70
+15:00 - 16:00,3200,750,90
+16:00 - 17:00,3600,820,110
+17:00 - 18:00,2500,560,75
