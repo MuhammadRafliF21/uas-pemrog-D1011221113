@@ -32,3 +32,6 @@ Selain itu, proyek ini menyajikan visualisasi grafik 3 panel (fluktuasi arus `Q`
 2. Instal pustaka yang diperlukan:
    ```bash
    pip install pandas numpy matplotlib
+3. Jalankan notebook:
+   ```bash
+   jupyter notebook notebooks/analisis_D1_D1011221113(1).ipynb
